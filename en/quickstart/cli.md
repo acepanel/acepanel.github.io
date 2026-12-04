@@ -129,16 +129,16 @@ acepanel database delete-server --name <name>
 acepanel backup list --type <type>
 acepanel backup website --name <name> [--storage <id>]
 acepanel backup database --type <type> --name <name> [--storage <id>]
-acepanel backup path --path <directory> [--storage <id>]
+acepanel backup path --path <directory> [--name <backup-name>] [--storage <id>]
 acepanel backup panel
-acepanel backup clear --type <type> --file <prefix> --keep <count> [--storage <id>]
+acepanel backup clear --type <type> --file <backup-name> --keep <count> [--storage <id>]
 
 acepanel restore website --name <name> --file <backup>
 acepanel restore database --type <type> --name <name> --file <backup>
 acepanel restore panel --file <backup>
 ```
 
-Backup listing supports `website`, `path`, `panel`, `mysql`, `postgresql`, `clickhouse`, `redis`, and `valkey`. Database backup and restore support MySQL, PostgreSQL, ClickHouse, Redis, and Valkey. A backup filename can be absolute or relative to the default backup directory as described by the command. Restoring the panel restarts it automatically.
+Backup listing supports `website`, `path`, `panel`, `mysql`, `postgresql`, `clickhouse`, `redis`, and `valkey`. Database backup and restore support MySQL, PostgreSQL, ClickHouse, Redis, and Valkey. A backup filename can be absolute or relative to the default backup directory as described by the command. Backup files are named `<backup-name>_<time>`, where the backup name is the `--name` passed to the backup command; for a directory `--name` is optional and defaults to the directory name. `backup clear` only counts the backups whose name is exactly `<backup-name>`. Restoring the panel restarts it automatically.
 
 ## Scheduled Tasks
 

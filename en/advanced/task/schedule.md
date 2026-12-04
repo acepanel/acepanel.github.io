@@ -34,6 +34,16 @@ Click the **Create Task** button to create a new scheduled task.
 
 For **Backup Data** and **Log Rotation** tasks you can also set a **Retention Count** to keep only the most recent backups/archives and automatically clear older ones, and select the target **Storage**.
 
+When backing up directories you can also set a **Backup Name**. Backup files are named `<backup name>_<time>` and the retention count is applied per backup name. The backup name can contain placeholders, which are replaced for each directory:
+
+| Placeholder | Replaced with                      | Example for `/opt/app/data` |
+|-------------|------------------------------------|-----------------------------|
+| `{name}`    | Directory name                     | `data`                      |
+| `{parent}`  | Parent directory name              | `app`                       |
+| `{path}`    | Full path with `/` replaced by `_` | `opt_app_data`              |
+
+The default is `{name}`. Every directory in a task must end up with a different backup name, so when several directories share a name (for example several `data` directories), use something like `{parent}_{name}` or `{path}`.
+
 ::: tip Process Lock
 Enable **Process Lock** to prevent duplicate execution: if the previous run is still in progress, the current run is skipped.
 :::
