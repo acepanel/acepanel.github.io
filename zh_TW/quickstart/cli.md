@@ -94,7 +94,7 @@ acepanel firewall port 443 --remove
 
 `firewall port` 支援單一連接埠或連接埠範圍。 `--protocol`（`-p`）可設為 `tcp`、`udp` 或 `tcp/udp`，預設是 `tcp/udp`；`--remove` 用於刪除符合的規則。遠端管理時，除非已經驗證其他存取控制有效，否則不要關閉防火牆。
 
-## 網站和證書
+## 網站和憑證
 
 ```bash
 acepanel website list
@@ -109,7 +109,7 @@ acepanel cert renew --all
 
 建立網站時，`--type`（`-t`）支援 `proxy`、`static` 和 `php`；`--domains`（`-d`）與 `--listens`（`-l`）可以重複填寫；還可使用 `--path`（`-p`）、`--proxy`、`--php`、`--db`、`--db-name`、`--db-user`、`--db-password` 和 `--remark`。
 
-`website remove` 會保留網站目錄和同名資料庫； `website delete` 會同時刪除這些資料並自動解除證書關聯，且不可恢復。 `website cert` 從伺服器檔案讀取證書和私鑰，應保護兩個檔案路徑，絕不能把私鑰貼上到 Shell 歷史中。
+`website remove` 會保留網站目錄和同名資料庫； `website delete` 會同時刪除這些資料並自動解除憑證關聯，且不可恢復。 `website cert` 從伺服器檔案讀取憑證和私鑰，應保護兩個檔案路徑，絕不能把私鑰貼上到 Shell 歷史中。
 
 更換目前 Web 伺服器後，使用 `acepanel website rebuild` 為其重建網站設定。伺服器專屬設定需要手動遷移；參見[切換 Web 伺服器](../advanced/website#切換-web-伺服器)。
 
@@ -129,16 +129,16 @@ acepanel database delete-server --name <name>
 acepanel backup list --type <type>
 acepanel backup website --name <name> [--storage <id>]
 acepanel backup database --type <type> --name <name> [--storage <id>]
-acepanel backup path --path <directory> [--storage <id>]
+acepanel backup path --path <directory> [--name <backup-name>] [--storage <id>]
 acepanel backup panel
-acepanel backup clear --type <type> --file <prefix> --keep <count> [--storage <id>]
+acepanel backup clear --type <type> --file <backup-name> --keep <count> [--storage <id>]
 
 acepanel restore website --name <name> --file <backup>
 acepanel restore database --type <type> --name <name> --file <backup>
 acepanel restore panel --file <backup>
 ```
 
-備份列表支援 `website`、`path`、`panel`、`mysql`、`postgresql`、`clickhouse`、`redis` 和 `valkey`。資料庫備份和恢復支援 MySQL、PostgreSQL、ClickHouse、Redis 和 Valkey。備份檔名可以是絕對路徑，也可以是相對於命令所述預設備份目錄的路徑。恢復面板後會自動重啟面板服務。
+備份列表支援 `website`、`path`、`panel`、`mysql`、`postgresql`、`clickhouse`、`redis` 和 `valkey`。資料庫備份和恢復支援 MySQL、PostgreSQL、ClickHouse、Redis 和 Valkey。備份檔名可以是絕對路徑，也可以是相對於命令所述預設備份目錄的路徑。備份檔案按 `<backup-name>_<time>` 命名，其中備份名稱就是備份指令的 `--name` 參數；備份目錄時 `--name` 可省略，預設為目錄名稱。 `backup clear` 只計算名稱恰好為 `<backup-name>` 的備份。恢復面板後會自動重啟面板服務。
 
 ## 計劃任務
 
