@@ -76,7 +76,7 @@ function nav(): DefaultTheme.NavItem[] {
     text: "支持",
     link: locale == 'zh_CN' ? '/support' : `/${locale}/support`
   }, {
-    text: "🔥證書",
+    text: "🔥憑證",
     link: locale == 'zh_CN' ? '/cert' : `/${locale}/cert`
   }, {
     text: "關於",
@@ -251,13 +251,13 @@ function sidebarAdvanced(): DefaultTheme.SidebarItem[] {
       link: '/database/elasticsearch'
     }]
   }, {
-    text: "證書",
+    text: "憑證",
     collapsed: true,
     items: [{
       text: "概述",
       link: '/cert'
     }, {
-      text: "證書",
+      text: "憑證",
       link: '/cert/cert'
     }, {
       text: "賬號",

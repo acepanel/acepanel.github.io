@@ -225,13 +225,14 @@ acepanel backup website -n <website_name> [-s <storage_id>]
 acepanel backup database -t <type> -n <database_name> [-s <storage_id>]
 
 # Backup an arbitrary directory
-acepanel backup path -p <directory_path> [-s <storage_id>]
+# <backup_name> names the backup file and defaults to the directory name
+acepanel backup path -p <directory_path> [-n <backup_name>] [-s <storage_id>]
 
 # Backup the panel itself
 acepanel backup panel
 
 # Clean up old backups, keeping the most recent <keep> copies
-# <file> is the file name prefix used to match backups of the same target
+# <file> is the backup name: the backup file name without the time and extension
 acepanel backup clear -t <type> -f <file> -k <keep> [-s <storage_id>]
 ```
 

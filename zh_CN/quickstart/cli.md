@@ -129,16 +129,16 @@ acepanel database delete-server --name <name>
 acepanel backup list --type <type>
 acepanel backup website --name <name> [--storage <id>]
 acepanel backup database --type <type> --name <name> [--storage <id>]
-acepanel backup path --path <directory> [--storage <id>]
+acepanel backup path --path <directory> [--name <backup-name>] [--storage <id>]
 acepanel backup panel
-acepanel backup clear --type <type> --file <prefix> --keep <count> [--storage <id>]
+acepanel backup clear --type <type> --file <backup-name> --keep <count> [--storage <id>]
 
 acepanel restore website --name <name> --file <backup>
 acepanel restore database --type <type> --name <name> --file <backup>
 acepanel restore panel --file <backup>
 ```
 
-备份列表支持 `website`、`path`、`panel`、`mysql`、`postgresql`、`clickhouse`、`redis` 和 `valkey`。数据库备份和恢复支持 MySQL、PostgreSQL、ClickHouse、Redis 和 Valkey。备份文件名可以是绝对路径，也可以是相对于命令所述默认备份目录的路径。恢复面板后会自动重启面板服务。
+备份列表支持 `website`、`path`、`panel`、`mysql`、`postgresql`、`clickhouse`、`redis` 和 `valkey`。数据库备份和恢复支持 MySQL、PostgreSQL、ClickHouse、Redis 和 Valkey。备份文件名可以是绝对路径，也可以是相对于命令所述默认备份目录的路径。备份文件按 `<backup-name>_<time>` 命名，其中备份名称就是备份命令的 `--name` 参数；备份目录时 `--name` 可省略，默认为目录名称。 `backup clear` 只统计名称恰好为 `<backup-name>` 的备份。恢复面板后会自动重启面板服务。
 
 ## 计划任务
 
