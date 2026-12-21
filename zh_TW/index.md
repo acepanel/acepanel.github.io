@@ -12,6 +12,11 @@ hero:
     - theme: alt
       text: 快速安裝
       link: /quickstart/install
+    - theme: sponsor
+      text: 線上試用
+      link: https://api-public.leaflow.net/app/acepanel?redirect=1
+      target: _blank
+  demo: 示範帳號 <code>demo</code> · 密碼 <code>demo123456</code> · 由 Leaflow 提供
 features:
   - icon: ✨
     title: 極低佔用
@@ -47,17 +52,8 @@ features:
     <a href="https://www.dkdun.cn/aff/MQZZNVHQ" style="padding: 1rem;">
       <img width="160" src="/partners/dk.png" alt="LF Cloud">
     </a>
-    <a href="https://cloud.panguidc.com/aff/DMRRFVJX" style="padding: 1rem;">
-      <img width="160" src="/partners/pangu.png" alt="Pangu Cloud">
-    </a>
     <a href="https://waf.pro/">
       <img width="160" src="/partners/wafpro.png" alt="WAFPRO" style="padding: 1rem;">
-    </a>
-    <a href="https://scdn.ddunyun.com/">
-      <img width="160" src="/partners/ddunyun.png" alt="DunYun SCDN" style="padding: 1rem;">
-    </a>
-    <a href="https://kuocai.cn/" style="padding: 1rem;">
-      <img width="160" src="/partners/kuocai.png" alt="Kuocai CDN">
     </a>
     <a href="https://1ms.run/" style="padding: 1rem;">
       <img width="160" src="/partners/1ms.svg" alt="Millisecond Mirror">

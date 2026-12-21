@@ -12,6 +12,11 @@ hero:
     - theme: alt
       text: Quick install
       link: /quickstart/install
+    - theme: sponsor
+      text: Online demo
+      link: https://api-public.leaflow.net/app/acepanel?redirect=1
+      target: _blank
+  demo: Demo username <code>demo</code> · password <code>demo123456</code> · provided by Leaflow
 features:
   - icon: ✨
     title: Extremely low occupancy
@@ -48,17 +53,8 @@ features:
     <a href="https://www.dkdun.cn/aff/MQZZNVHQ" style="padding: 1rem;">
       <img width="160" src="/partners/dk.png" alt="LF Cloud">
     </a>
-    <a href="https://cloud.panguidc.com/aff/DMRRFVJX" style="padding: 1rem;">
-      <img width="160" src="/partners/pangu.png" alt="Pangu Cloud">
-    </a>
     <a href="https://waf.pro/">
       <img width="160" src="/partners/wafpro.png" alt="WAFPRO" style="padding: 1rem;">
-    </a>
-    <a href="https://scdn.ddunyun.com/">
-      <img width="160" src="/partners/ddunyun.png" alt="DunYun SCDN" style="padding: 1rem;">
-    </a>
-    <a href="https://kuocai.cn/" style="padding: 1rem;">
-      <img width="160" src="/partners/kuocai.png" alt="Kuocai CDN">
     </a>
     <a href="https://1ms.run/" style="padding: 1rem;">
       <img width="160" src="/partners/1ms.svg" alt="Millisecond Mirror">

@@ -98,3 +98,10 @@
 .icon {
   font-family: 'Noto Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Apple Color Emoji', emoji;
 }
+
+.hero-demo {
+  margin: 0;
+  padding-top: 16px;
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
