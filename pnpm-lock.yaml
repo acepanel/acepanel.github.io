@@ -664,8 +664,8 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
-  magic-string@1.5.1:
-    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
+  magic-string@1.5.2:
+    resolution: {integrity: sha512-2qRBu+k3e4ZLm5+37y3SCuyZTKnb0wu+yl31AHzCOS18Ys4KU4KRhcVb07LEGwiU7biGuHR1Bc6bWlovOUByaA==}
 
   make-dir@5.1.0:
     resolution: {integrity: sha512-IfpFq6UM39dUNiphpA6uDezNx/AvWyhwfICWPR3t1VspkgkMZrL+Rk1RbN1bx+aeNYwOrqGJgEgV3yotk+ZUVw==}
@@ -674,8 +674,8 @@ packages:
   mark.js@8.11.1:
     resolution: {integrity: sha512-1I+1qpDt4idfgLQG+BNWmrqku+7/2bi5nLf4YwF8y8zXvmfiTBY3PV3ZibfrjBueCByROpuBjLLFCajqkgYoLQ==}
 
-  markdown-it@15.1.1:
-    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
+  markdown-it@15.2.0:
+    resolution: {integrity: sha512-VNZbudCJJe79woBxhGjMtsUuJ3tyh+G7hG0HQRv5QpXx0CgoprqUuGsgeFPF5SjDe1IREN5OchFqx9YWVLk3NQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -920,18 +920,18 @@ packages:
   trim-lines@3.0.1:
     resolution: {integrity: sha512-kRj8B+YHZCc9kQYdWfJB2/oUl9rA99qbowYYBtr4ui4mZyAQ2JpvVBd/6U2YloATfqBhBTSMhTpgBHtU0Mf3Rg==}
 
-  twoslash-protocol@0.3.9:
-    resolution: {integrity: sha512-9/iwp+CXOnjFMPQuPL5PkuRbZnDoNpBvtJCLs9t8kDYkL3YHujbvnHfZA1i5fApDftVEdBw+T/4F+dH5kIzpYQ==}
+  twoslash-protocol@0.3.10:
+    resolution: {integrity: sha512-kf6RxFndjNn/c6nTsvlb2S/1u9I1CbNaMBdGitxuxuH0eiMxbKXjfr+OTxV5RYtXHfsd3btz03jD7HjqSYarew==}
 
-  twoslash-vue@0.3.9:
-    resolution: {integrity: sha512-2zO1u4iPhZz9k7ysuDaJL1FUn4SHzm78ZF6/0Q4yFR2VP3NW0JwRpw/4cWqEM6ye3pDf8Zr9lVPBvsX4uK315A==}
+  twoslash-vue@0.3.10:
+    resolution: {integrity: sha512-p/PWKLK6um7TxPxsFFyBBhYFw4s5YDFrAos7EhELAdTHp9SRbKsq7dp6VfQRU8DrCkhgwQNluTnb4s3cFOwlIQ==}
     peerDependencies:
       typescript: ^5.5.0 || ^6.0.0
 
-  twoslash@0.3.9:
-    resolution: {integrity: sha512-rDclk+OtzuTX+tnea7DYLCkqGQ3eP0IyfD+kzUJ7t46X/NzlaxwrhecmEBNuSCuEn3V+n1PhcjUUQQ7gUJzX5Q==}
+  twoslash@0.3.10:
+    resolution: {integrity: sha512-I+aVlvFe9WmiJnO19OIJ//1siPGUaepNZ896J6MfyradFU+BEiKTrdAt3R76w9kMb6M6FYqfGY88toegz/mtog==}
     peerDependencies:
-      typescript: ^5.5.0 || ^6.0.0
+      typescript: ^5.5.0 || ^6.0.0 || ^7.0.0
 
   typescript@6.0.3:
     resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
@@ -1250,7 +1250,7 @@ snapshots:
     dependencies:
       '@shikijs/core': 4.7.0
       '@shikijs/types': 4.7.0
-      twoslash: 0.3.9(typescript@6.0.3)
+      twoslash: 0.3.10(typescript@6.0.3)
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
@@ -1270,15 +1270,15 @@ snapshots:
       '@shikijs/twoslash': 4.7.0(typescript@6.0.3)
       floating-vue: 5.4.0(vue@3.5.48(typescript@6.0.3))
       lz-string-es: 1.0.0
-      magic-string: 1.5.1
-      markdown-it: 15.1.1
+      magic-string: 1.5.2
+      markdown-it: 15.2.0
       mdast-util-from-markdown: 2.1.0
       mdast-util-gfm: 3.1.0
       mdast-util-to-hast: 13.2.2
       ohash: 2.0.12
       shiki: 4.7.0
-      twoslash: 0.3.9(typescript@6.0.3)
-      twoslash-vue: 0.3.9(typescript@6.0.3)
+      twoslash: 0.3.10(typescript@6.0.3)
+      twoslash-vue: 0.3.10(typescript@6.0.3)
       vue: 3.5.48(typescript@6.0.3)
     transitivePeerDependencies:
       - '@nuxt/kit'
@@ -1629,7 +1629,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magic-string@1.5.1:
+  magic-string@1.5.2:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -1638,7 +1638,7 @@ snapshots:
 
   mark.js@8.11.1: {}
 
-  markdown-it@15.1.1:
+  markdown-it@15.2.0:
     dependencies:
       argparse: 3.0.5
       entities: 8.1.0
@@ -2052,21 +2052,21 @@ snapshots:
 
   trim-lines@3.0.1: {}
 
-  twoslash-protocol@0.3.9: {}
+  twoslash-protocol@0.3.10: {}
 
-  twoslash-vue@0.3.9(typescript@6.0.3):
+  twoslash-vue@0.3.10(typescript@6.0.3):
     dependencies:
       '@vue/language-core': 3.4.3
-      twoslash: 0.3.9(typescript@6.0.3)
-      twoslash-protocol: 0.3.9
+      twoslash: 0.3.10(typescript@6.0.3)
+      twoslash-protocol: 0.3.10
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
 
-  twoslash@0.3.9(typescript@6.0.3):
+  twoslash@0.3.10(typescript@6.0.3):
     dependencies:
       '@typescript/vfs': 1.6.6(typescript@6.0.3)
-      twoslash-protocol: 0.3.9
+      twoslash-protocol: 0.3.10
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
